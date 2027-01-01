@@ -56,7 +56,7 @@ class CityStrain extends DataObject_1.DataObject {
         this._draftedOn = turn;
         this._drafted += turns;
     }
-    /** Somebody is spent on hurrying, and it's `turns` more before that's forgotten. */
+    /** People are spent on hurrying, and it's `turns` more, for all of them together, before that's forgotten. */
     hurry(turns) {
         this._hurried += turns;
     }

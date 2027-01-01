@@ -30,7 +30,7 @@ export declare class CityStrain extends DataObject {
   isOver(): boolean;
   /** Somebody is drafted on `turn`, and it's `turns` more before that's forgotten. */
   draft(turn: number, turns: number): void;
-  /** Somebody is spent on hurrying, and it's `turns` more before that's forgotten. */
+  /** People are spent on hurrying, and it's `turns` more, for all of them together, before that's forgotten. */
   hurry(turns: number): void;
   /**
    * `citizens` listened to propaganda, and are unhappy for `turns`. Another try finds many of the same people, so the
